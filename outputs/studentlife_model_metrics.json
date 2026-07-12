@@ -1,0 +1,34 @@
+{
+  "project": "Digital Detection of Depression Risk Among Students",
+  "dataset": "Dartmouth StudentLife",
+  "model": "Multiple Linear Regression",
+  "validation": "Leave-One-Out Cross-Validation",
+  "n_students": 38,
+  "target": "phq9_post",
+  "features": [
+    "baseline_phq9_score",
+    "active_fraction",
+    "conversation_frequency",
+    "conversation_minutes",
+    "phone_lock_frequency",
+    "phone_lock_minutes",
+    "phone_charge_frequency",
+    "phone_charge_minutes",
+    "avg_sleep_hours",
+    "avg_sleep_quality_bad",
+    "avg_daytime_sleepiness",
+    "avg_stress_score",
+    "avg_mood_score",
+    "avg_pam_score"
+  ],
+  "raw_predictions": {
+    "MAE": 4.320361129310259,
+    "RMSE": 5.511831523402943,
+    "R2": 0.08476312158903421
+  },
+  "clipped_predictions_0_to_27": {
+    "MAE": 4.035869311069162,
+    "RMSE": 5.27624987176528,
+    "R2": 0.16132759842623456
+  }
+}

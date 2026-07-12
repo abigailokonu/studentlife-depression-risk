@@ -1,0 +1,19 @@
+{
+  "target": "phq9_post",
+  "features": [
+    "baseline_phq9_score",
+    "active_fraction",
+    "conversation_frequency",
+    "conversation_minutes",
+    "phone_lock_frequency",
+    "phone_lock_minutes",
+    "phone_charge_frequency",
+    "phone_charge_minutes",
+    "avg_sleep_hours",
+    "avg_sleep_quality_bad",
+    "avg_daytime_sleepiness",
+    "avg_stress_score",
+    "avg_mood_score",
+    "avg_pam_score"
+  ]
+}
